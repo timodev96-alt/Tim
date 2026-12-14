@@ -44,6 +44,6 @@ TL1838 VS1838B 38Khz - 3Pin
 
 These two lists cover a big portion of the items I ordered so I didn't just buy random electronics, I bought what I thought would help make *Tim* a memorable first project! I didn't get too deep into building today since I spent the whole day testing all the parts.
 <p align="center">
-  <img src="Media/Journal%20Media/MyMessySetup.jpeg" alt="Messy desk after testing 32 parts" width="650" /><br />
+  <img src="Media/Journal%20Media/MyMessySetup.jpg" alt="Messy desk after testing 32 parts" width="650" /><br />
   <sub><i>My Messy setup right now!</i></sub>
 </p>
