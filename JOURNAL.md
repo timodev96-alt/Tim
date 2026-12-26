@@ -4,7 +4,7 @@ Author: "Timothy Fouad"
 Description : "-"
 Created at: "13th Of December, 2026"
 ---
-# Total time spent on this project: 4 Hours
+# Total time spent on this project: 7 Hours
 
 <p align="right">
   <img src="Media/Journal%20Media/AmazonReceipt.png" alt="Amazon Receipt" width="220" align="right" hspace="12" />
@@ -47,3 +47,17 @@ These two lists cover a big portion of the items I ordered so I didn't just buy 
   <img src="Media/Journal%20Media/MyMessySetup.jpg" alt="Messy desk after testing 32 parts" width="650" /><br />
   <sub><i>My Messy setup right now!</i></sub>
 </p>
+
+---
+
+
+# Day 2, 25th Of December.. 3H
+Today wasn't really a productive day. I tried to fix a dead `20x4 LCD screen` by replacing the `I2C module`, which ended up not working :( ... so that made me think of a better solution rather than buying a new screen. I'll make Tim a device without any built-in input functions and control it using my phone instead!
+
+So I didn't really do much today, though I did make a charging circuit to make Tim portable using a `TP4056 Lithium Battery Charger Board` and a `3.7V 1000mAh LiPo battery`. I also decided to use a multi-MCU connection to control Tim. Not sure if that's practical or not but I wanted to learn how to connect two MCUs (`Raspberry Pi Pico` & `38-pin ESP32`) and it was much easier than I thought... just wired the RX and TX together, let the MCUs share the same ground and BOOM it works!
+<p align="center">
+  <img src="Media/Journal%20Media/RX-TX_Connection.jpeg" alt="Messy desk after testing 32 parts" width="650" /><br />
+  <sub><i>RX-TX Connection between Raspberry Pi Pico and 38-pin ESP32</i></sub>
+</p>
+
+---
